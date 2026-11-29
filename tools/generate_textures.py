@@ -16,6 +16,16 @@ ROOT = Path(__file__).resolve().parents[1]
 FRAME_COUNT = 8
 FRAME_TIME = 3
 PIECES = ("helmet", "chestplate", "leggings", "boots")
+SPECIAL_PIECES = {
+    "mender_fedora": ("helmet",),
+    "mender_crown": ("helmet",),
+    "reaper": ("helmet",),
+    "rancher": ("boots",),
+    "obsidian_chestplate": ("chestplate",),
+    "tuxedo_cheap": ("chestplate", "leggings", "boots"),
+    "tuxedo_fancy": ("chestplate", "leggings", "boots"),
+    "tuxedo_elegant": ("chestplate", "leggings", "boots"),
+}
 
 WEAPONS = {
     "hyperion": ("#f5f0dc","#c99b45","#65d9ff","#57412a","rune"),
@@ -191,7 +201,8 @@ def main():
         if motif not in MOTIFS:
             raise ValueError(f"Unknown armour motif {motif!r} for {slug}")
         colors=MOTIFS[motif]
-        for piece_index,piece in enumerate(data["pieces"]):
+        actual_pieces=SPECIAL_PIECES.get(slug, tuple(data["pieces"]))
+        for piece_index,piece in enumerate(actual_pieces):
             base=armour_base(colors,piece_index,slug)
             save_animation(item_root/"armor"/slug/(piece+".png"),base,
                 lambda frame,index,c=colors,m=motif,s=slug,pi=piece_index:
