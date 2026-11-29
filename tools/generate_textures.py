@@ -108,7 +108,7 @@ def main():
     animation_dir.mkdir(parents=True, exist_ok=True)
     strip.save(animation_dir / "aurora_ripple.png")
     (animation_dir / "aurora_ripple.png.mcmeta").write_text(
-        '{"animation":{"frametime":3,"interpolate":true}}\\n', encoding="utf-8"
+        '{"animation":{"frametime":3,"interpolate":true}}\n', encoding="utf-8"
     )
     print("Generated 5 weapon sprites, 20 armour sprites, and an 8-frame Aurora ripple strip.")
 
