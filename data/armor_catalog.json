@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "description": "Named Hypixel SkyBlock armour texture catalogue. Each registered set generates its own helmet, chestplate, leggings and boots, with a visual motif chosen to match the set name and identity.",
+  "pieces": [
+    "helmet",
+    "chestplate",
+    "leggings",
+    "boots"
+  ],
+  "sets": [
+    [
+      "crimson",
+      "Crimson Armour",
+      "infernal",
+      "Molten crimson plates, blackened edges and ember seams."
+    ],
+    [
+      "burning_crimson",
+      "Burning Crimson Armour",
+      "infernal",
+      "Blackened crimson steel with hotter orange magma channels."
+    ],
+    [
+      "fiery_crimson",
+      "Fiery Crimson Armour",
+      "infernal",
+      "Bright scarlet plates with fierce flame-shaped trim."
+    ],
+    [
+      "infernal_crimson",
+      "Infernal Crimson Armour",
+      "infernal",
+      "Deep volcanic red, near-black metal and white-hot fissures."
+    ],
+    [
+      "necron",
+      "Necron's Armour",
+      "nether",
+      "Charcoal armour, dark-red ribs and a pulsing nether core."
+    ],
+    [
+      "storm",
+      "Storm's Armour",
+      "storm",
+      "Silver-blue robes, storm-cloud panels and branching lightning."
+    ],
+    [
+      "maxor",
+      "Maxor's Armour",
+      "storm",
+      "Pale cyan and steel with sharp speed-line accents."
+    ],
+    [
+      "goldor",
+      "Goldor's Armour",
+      "divine",
+      "Heavy ivory-gold plating, broad trim and a radiant crest."
+    ],
+    [
+      "aurora",
+      "Aurora Armour",
+      "aurora",
+      "Midnight violet with cyan and lavender topographic contour ripples."
+    ],
+    [
+      "terror",
+      "Terror Armour",
+      "infernal",
+      "Dark hunter-red scales, jagged points and glowing hot seams."
+    ],
+    [
+      "fervor",
+      "Fervor Armour",
+      "infernal",
+      "Warm red-orange plates with a fierce heart-like centre."
+    ],
+    [
+      "hollow",
+      "Hollow Armour",
+      "arcane",
+      "Ghostly pale violet, spectral cyan and hollow rune windows."
+    ],
+    [
+      "frozen_blaze",
+      "Frozen Blaze Armour",
+      "frost",
+      "Ice-blue plates, frozen spikes and pale glacial highlights."
+    ],
+    [
+      "blaze",
+      "Blaze Armour",
+      "infernal",
+      "Black iron with bright orange flame vents."
+    ],
+    [
+      "ember",
+      "Ember Armour",
+      "infernal",
+      "Ancient scorched bronze with ember-red inlays."
+    ],
+    [
+      "young_dragon",
+      "Young Dragon Armour",
+      "wind",
+      "Bright sky-blue scales and streamlined wind-shaped trim."
+    ],
+    [
+      "old_dragon",
+      "Old Dragon Armour",
+      "ancient",
+      "Weathered bronze scales, deep shadows and aged gold."
+    ],
+    [
+      "wise_dragon",
+      "Wise Dragon Armour",
+      "arcane",
+      "Royal violet scales, sapphire runes and arcane details."
+    ],
+    [
+      "strong_dragon",
+      "Strong Dragon Armour",
+      "dragon",
+      "Bold crimson scales, heavy gold edges and powerful plates."
+    ],
+    [
+      "superior_dragon",
+      "Superior Dragon Armour",
+      "divine",
+      "Rich royal gold, ivory highlights and ornate dragon crests."
+    ],
+    [
+      "unstable_dragon",
+      "Unstable Dragon Armour",
+      "storm",
+      "Storm-purple scales with crackling electric accents."
+    ],
+    [
+      "protector_dragon",
+      "Protector Dragon Armour",
+      "stone",
+      "Stone-grey scales, layered defensive plates and muted blue."
+    ],
+    [
+      "holy_dragon",
+      "Holy Dragon Armour",
+      "divine",
+      "White-gold scales, radiant trim and sacred motifs."
+    ],
+    [
+      "skeleton_master",
+      "Skeleton Master's Armour",
+      "bone",
+      "Bone-white plates, dark joints and archer-like markings."
+    ],
+    [
+      "skeleton_soldier",
+      "Skeleton Soldier Armour",
+      "bone",
+      "Aged bone plating, leather-dark joints and steel rivets."
+    ],
+    [
+      "zombie_knight",
+      "Zombie Knight Armour",
+      "undead",
+      "Weathered iron, sickly green patina and knightly trim."
+    ],
+    [
+      "zombie_soldier",
+      "Zombie Soldier Armour",
+      "undead",
+      "Dull iron plates, mossy green shadows and worn edges."
+    ],
+    [
+      "adaptive",
+      "Adaptive Armour",
+      "arcane",
+      "Shifting purple panels with prismatic highlights."
+    ],
+    [
+      "necromancer_lord",
+      "Necromancer Lord Armour",
+      "arcane",
+      "Deep violet robes, soul-blue gems and necromantic runes."
+    ],
+    [
+      "shadow_assassin",
+      "Shadow Assassin Armour",
+      "shadow",
+      "Matte black armour, red-violet edges and stealth markings."
+    ],
+    [
+      "sa",
+      "Shadow Assassin Armour",
+      "shadow",
+      "Matte black armour, red-violet edges and stealth markings."
+    ],
+    [
+      "super_heavy",
+      "Super Heavy Armour",
+      "stone",
+      "Massive dark-steel plates, reinforced rivets and thick trim."
+    ],
+    [
+      "heavy",
+      "Heavy Armour",
+      "stone",
+      "Dense iron plates with simple reinforced seams."
+    ],
+    [
+      "rotten",
+      "Rotten Armour",
+      "undead",
+      "Rotting green-brown fabric, torn edges and dull metal."
+    ],
+    [
+      "mender_fedora",
+      "Mender Fedora",
+      "divine",
+      "Ivory healer headwear with a soft gold medical sigil."
+    ],
+    [
+      "mender_crown",
+      "Mender Crown",
+      "divine",
+      "Radiant ivory crown with gold healing accents."
+    ],
+    [
+      "reaper",
+      "Reaper Mask",
+      "undead",
+      "Dark iron mask, spectral green eye slits and grim detailing."
+    ],
+    [
+      "reaper_armor",
+      "Reaper Armour",
+      "undead",
+      "Dark layered plates, ghost-green soul accents and worn steel."
+    ],
+    [
+      "revenant",
+      "Revenant Armour",
+      "undead",
+      "Bone-grey armour with undead green seams."
+    ],
+    [
+      "tarantula",
+      "Tarantula Armour",
+      "venom",
+      "Black-purple carapace with venom-green joints."
+    ],
+    [
+      "mastiff",
+      "Mastiff Armour",
+      "earth",
+      "Warm amber hide, sturdy leather panels and canine motifs."
+    ],
+    [
+      "final_destination",
+      "Final Destination Armour",
+      "end",
+      "End-stone violet, black panels and ender-purple energy."
+    ],
+    [
+      "sorrow",
+      "Sorrow Armour",
+      "ghost",
+      "Muted spectral teal, ghostly cyan and translucent-looking trim."
+    ],
+    [
+      "glacite",
+      "Glacite Armour",
+      "frost",
+      "Glacial blue crystal plates with icy white edges."
+    ],
+    [
+      "yog",
+      "Yog Armour",
+      "infernal",
+      "Sulphur-yellow mineral plates with lava-orange cracks."
+    ],
+    [
+      "divan",
+      "Divan's Armour",
+      "mining",
+      "Deep mineral green, polished gold and gem-like inlays."
+    ],
+    [
+      "mineral",
+      "Mineral Armour",
+      "mining",
+      "Stone-grey plates with bright ore veins and gold rivets."
+    ],
+    [
+      "goblin",
+      "Goblin Armour",
+      "earth",
+      "Olive-green patched gear, brass scraps and goblin-style details."
+    ],
+    [
+      "mithril_coat",
+      "Mithril Coat",
+      "mining",
+      "Cool silver-blue mithril weave with crisp metallic trim."
+    ],
+    [
+      "leaflet",
+      "Leaflet Armour",
+      "nature",
+      "Fresh leaf-green panels, veins and wooden-brown seams."
+    ],
+    [
+      "mushroom",
+      "Mushroom Armour",
+      "nature",
+      "Red mushroom-cap panels, cream spots and earthy trim."
+    ],
+    [
+      "cactus",
+      "Cactus Armour",
+      "nature",
+      "Desert green plates with sharp thorn-like spikes."
+    ],
+    [
+      "farm_suit",
+      "Farm Suit",
+      "farm",
+      "Warm straw-gold fabric, green stitching and farm motifs."
+    ],
+    [
+      "farm_armor",
+      "Farm Armour",
+      "farm",
+      "Golden wheat tones, green trim and stitched field patterns."
+    ],
+    [
+      "rancher",
+      "Rancher's Boots",
+      "farm",
+      "Practical leather-brown gear with green and gold stitching."
+    ],
+    [
+      "melon",
+      "Melon Armour",
+      "farm",
+      "Fresh melon-green rind with pink-red fruit accents."
+    ],
+    [
+      "cropie",
+      "Cropie Armour",
+      "farm",
+      "Warm orange crop-fibre panels with leafy green seams."
+    ],
+    [
+      "squash",
+      "Squash Armour",
+      "farm",
+      "Golden squash-orange plates with deep green leaf details."
+    ],
+    [
+      "fermento",
+      "Fermento Armour",
+      "farm",
+      "Rich harvest-gold panels with layered leafy trim."
+    ],
+    [
+      "rabbit",
+      "Rabbit Armour",
+      "nature",
+      "Soft cream and warm brown panels with agile, light details."
+    ],
+    [
+      "angler",
+      "Angler Armour",
+      "ocean",
+      "Deep ocean-blue scales, rope-like seams and fishing details."
+    ],
+    [
+      "salmon",
+      "Salmon Armour",
+      "ocean",
+      "Salmon-pink scales with cool silver-blue fins."
+    ],
+    [
+      "divers",
+      "Diver's Armour",
+      "ocean",
+      "Deep-sea navy plates, aqua glass and brass fittings."
+    ],
+    [
+      "sponge",
+      "Sponge Armour",
+      "ocean",
+      "Golden porous texture, sea-blue trim and bubbly highlights."
+    ],
+    [
+      "shark_scale",
+      "Shark Scale Armour",
+      "ocean",
+      "Steel-blue sharkskin scales, pale fin edges and ocean glow."
+    ],
+    [
+      "werewolf",
+      "Werewolf Armour",
+      "shadow",
+      "Moonlit charcoal fur, muted crimson and claw-like trim."
+    ],
+    [
+      "speedster",
+      "Speedster Armour",
+      "wind",
+      "Electric cyan panels with fast directional streaks."
+    ],
+    [
+      "hardened_diamond",
+      "Hardened Diamond Armour",
+      "mining",
+      "Faceted pale-blue diamond plates and bright crystal edges."
+    ],
+    [
+      "lapis",
+      "Lapis Armour",
+      "mining",
+      "Deep lapis-blue crystal panels and cobalt highlights."
+    ],
+    [
+      "emerald",
+      "Emerald Armour",
+      "mining",
+      "Rich emerald-green facets with bright gem edges."
+    ],
+    [
+      "obsidian_chestplate",
+      "Obsidian Chestplate",
+      "stone",
+      "Near-black obsidian facets with violet reflective edges."
+    ],
+    [
+      "perfect",
+      "Perfect Armour",
+      "mining",
+      "Clean geometric gemstone plates with polished metallic borders."
+    ],
+    [
+      "tuxedo_cheap",
+      "Cheap Tuxedo",
+      "formal",
+      "Black formal fabric, white shirt front and a small red bow."
+    ],
+    [
+      "tuxedo_fancy",
+      "Fancy Tuxedo",
+      "formal",
+      "Black satin, crisp white lapels and a refined red accent."
+    ],
+    [
+      "tuxedo_elegant",
+      "Elegant Tuxedo",
+      "formal",
+      "Deep black formalwear, ivory trim and a subtle gold accent."
+    ]
+  ]
+}
