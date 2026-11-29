@@ -22,9 +22,15 @@ An original, vanilla-inspired Hypixel SkyBlock resource pack focused on crisp 16
 
 The target is Minecraft 26.2 with Fabric and Sodium. Sodium is a renderer, not an item-override/CIT loader. SkyBlock-specific item recognition therefore needs a separately supported item-model/CIT implementation. Exact pack metadata and loader requirements will be added only after they are verified for the target Minecraft version.
 
+## Armour catalogue
+
+The named armour registry lives in `data/armor_catalog.json`. The generator creates separate helmet, chestplate, leggings and boots sprites for each registered full set, with a distinct colour palette and animation motif chosen to fit its name (infernal, frost, ocean, mining, dragon, divine, and more). Special one-piece items can be registered with only their actual equipment slot. The registry is being expanded against the in-game catalogue; it should not be treated as a verified exhaustive list until cross-checked against current Hypixel item data.
+
+Run `python tools/generate_textures.py` to generate all registered assets. GitHub Actions also regenerates them when the catalogue or generator changes.
+
 ## Project status
 
-This repository is the art and resource-pack source. Textures and animation metadata are being added in stages. No Faithful assets are included; the visual direction is an original interpretation of a clean, detailed vanilla-style 16x pack.
+This repository is the art and resource-pack source. No Faithful assets are included; the visual direction is an original interpretation of a clean, detailed vanilla-style 16x pack.
 
 ## Credits
 
