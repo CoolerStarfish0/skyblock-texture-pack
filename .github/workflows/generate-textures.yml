@@ -6,6 +6,7 @@ on:
     paths:
       - "tools/generate_textures.py"
       - "requirements.txt"
+      - "data/armor_catalog.json"
       - ".github/workflows/generate-textures.yml"
   workflow_dispatch:
 
