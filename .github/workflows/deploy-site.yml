@@ -58,6 +58,8 @@ jobs:
           cat > site/downloads/latest.json <<EOF
           {"name":"SkyBlock Texture Pack Preview","file":"SkyBlock-Texture-Pack-Preview.zip","kind":"artwork-preview","generated_at":"$(date -u +%Y-%m-%dT%H:%M:%SZ)"}
           EOF
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
