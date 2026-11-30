@@ -1,6 +1,14 @@
 # SkyBlock Texture Pack
 
-An original, vanilla-inspired Hypixel SkyBlock resource pack focused on crisp 16x item art, short weapon silhouettes, and animated visual effects.
+An original, vanilla-inspired Hypixel SkyBlock texture-art project focused on crisp 16x concepts, short weapon silhouettes, and animated visual effects.
+
+## Download website
+
+The project website is published with GitHub Pages:
+
+**https://coolerstarfish0.github.io/skyblock-texture-pack/**
+
+The website provides the latest generated **artwork preview ZIP**. This is not yet an installable Minecraft resource pack: current sprites are not mapped to Hypixel item IDs, armour sprites are not wearable armour-layer UV maps, and a verified CIT/item-model implementation and Minecraft 26.2 pack metadata are still pending.
 
 ## Planned art direction
 
@@ -18,19 +26,27 @@ An original, vanilla-inspired Hypixel SkyBlock resource pack focused on crisp 16
 - **Aurora — Topographic Ripple:** navy/purple base with cyan, lavender and silver contour lines; the four pieces use distinct patterns and a looping ripple effect.
 - **Goldor — Divine Guardian:** ivory and gold heavy plating.
 
-## Compatibility
+## Compatibility and installability
 
 The target is Minecraft 26.2 with Fabric and Sodium. Sodium is a renderer, not an item-override/CIT loader. SkyBlock-specific item recognition therefore needs a separately supported item-model/CIT implementation. Exact pack metadata and loader requirements will be added only after they are verified for the target Minecraft version.
 
 ## Armour catalogue
 
-The named armour registry lives in `data/armor_catalog.json`. The generator creates separate helmet, chestplate, leggings and boots sprites for each registered full set, with a distinct colour palette and animation motif chosen to fit its name (infernal, frost, ocean, mining, dragon, divine, and more). Special one-piece items can be registered with only their actual equipment slot. The registry is being expanded against the in-game catalogue; it should not be treated as a verified exhaustive list until cross-checked against current Hypixel item data.
+The named armour registry lives in `data/armor_catalog.json`. The generator creates separate helmet, chestplate, leggings and boots sprites for each registered full set, with a distinct colour palette and animation motif chosen to fit its name. Special one-piece items can be registered with only their actual equipment slot. The registry currently has 74 entries, but is not yet a verified exhaustive list of every current Hypixel armour item.
 
-Run `python tools/generate_textures.py` to generate all registered assets. GitHub Actions also regenerates them when the catalogue or generator changes.
+Run `python tools/generate_textures.py` to generate all registered assets. GitHub Actions regenerates assets and publishes the website preview bundle when relevant files change.
 
 ## Project status
 
-This repository is the art and resource-pack source. No Faithful assets are included; the visual direction is an original interpretation of a clean, detailed vanilla-style 16x pack.
+- [x] Original animated weapon and armour concept sprites
+- [x] Data-driven armour catalogue and texture generator
+- [x] Public project download website and automated preview ZIP publishing
+- [ ] Verified exhaustive Hypixel armour/item coverage
+- [ ] Minecraft wearable armour-layer textures
+- [ ] Verified SkyBlock item matching through a compatible CIT/item-model loader
+- [ ] Final Minecraft 26.2 resource-pack metadata and in-game compatibility testing
+
+No Faithful assets are included; the visual direction is an original interpretation of a clean, detailed vanilla-style 16x pack.
 
 ## Credits
 
