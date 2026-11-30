@@ -28,21 +28,22 @@ The website provides the latest generated **artwork preview ZIP**. This is not y
 
 ## Compatibility and installability
 
-The target is Minecraft 26.2 with Fabric and Sodium. Sodium is a renderer, not an item-override/CIT loader. SkyBlock-specific item recognition therefore needs a separately supported item-model/CIT implementation. Exact pack metadata and loader requirements will be added only after they are verified for the target Minecraft version.
+The target is Minecraft 26.2 with Fabric and Sodium. Wearable UV maps are now generated using Minecraft's 64x32 armour-layer atlas layout (8 animated frames per texture). They are still not automatically selected for each SkyBlock set: Sodium is a renderer, not an item-override/CIT loader. SkyBlock-specific item recognition therefore needs a separately supported item-model/CIT implementation. Exact pack metadata and loader requirements will be added only after they are verified for the target Minecraft version.
 
 ## Armour catalogue
 
 The named armour registry lives in `data/armor_catalog.json`. The generator creates separate helmet, chestplate, leggings and boots sprites for each registered full set, with a distinct colour palette and animation motif chosen to fit its name. Special one-piece items can be registered with only their actual equipment slot. The registry currently has 74 entries, but is not yet a verified exhaustive list of every current Hypixel armour item.
 
-Run `python tools/generate_textures.py` to generate all registered assets. GitHub Actions regenerates assets and publishes the website preview bundle when relevant files change.
+Run `python tools/generate_textures.py` to generate inventory concepts and `python tools/generate_wearable_armor.py` to generate wearable player-model UV textures. The latter writes `assets/minecraft/textures/models/armor/{set}_layer_1.png` and `{set}_layer_2.png`, with matching animation metadata. GitHub Actions regenerates both and publishes them in the website preview bundle when relevant files change.
 
 ## Project status
 
-- [x] Original animated weapon and armour concept sprites
+- [x] Original animated weapon and armour inventory concepts
+- [x] Wearable Minecraft armour UV texture generator (64x32 UV frame, animated strips)
 - [x] Data-driven armour catalogue and texture generator
 - [x] Public project download website and automated preview ZIP publishing
 - [ ] Verified exhaustive Hypixel armour/item coverage
-- [ ] Minecraft wearable armour-layer textures
+- [ ] In-game validation of wearable armour UV textures on player models
 - [ ] Verified SkyBlock item matching through a compatible CIT/item-model loader
 - [ ] Final Minecraft 26.2 resource-pack metadata and in-game compatibility testing
 
