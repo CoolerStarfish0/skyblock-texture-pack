@@ -8,6 +8,7 @@ on:
       - "assets/**"
       - "data/armor_catalog.json"
       - "tools/generate_textures.py"
+      - "tools/generate_wearable_armor.py"
       - "requirements.txt"
       - ".github/workflows/deploy-site.yml"
   workflow_dispatch:
@@ -33,20 +34,23 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
-      - name: Generate current texture artwork
+      - name: Generate current item artwork
         run: python tools/generate_textures.py
+      - name: Generate wearable armour UV textures
+        run: python tools/generate_wearable_armor.py
       - name: Assemble preview download
         run: |
-          mkdir -p site/downloads package/assets/skyblock/textures/item
+          mkdir -p site/downloads package/assets/skyblock/textures/item package/assets/minecraft/textures/models/armor
           cp -R assets/skyblock/textures/item/. package/assets/skyblock/textures/item/
+          cp -R assets/minecraft/textures/models/armor/. package/assets/minecraft/textures/models/armor/
           cat > package/README.txt <<'EOF'
           SKYBLOCK TEXTURE PACK — ARTWORK PREVIEW
           
           This archive contains generated original texture concepts from the SkyBlock Texture Pack project.
           It is NOT currently a drop-in Minecraft resource pack.
           
-          The sprites are not connected to Hypixel item IDs, the armour sprites are not Minecraft wearable
-          armour-layer UV textures, and no verified CIT/item-model loader configuration is included.
+          Wearable armour UV textures are included under assets/minecraft/textures/models/armor.
+          They are not yet routed to Hypixel item IDs, and no verified CIT/item-model loader configuration is included.
           Do not place this archive in the Minecraft resourcepacks folder expecting it to work.
           
           Source: https://github.com/CoolerStarfish0/skyblock-texture-pack
